@@ -22,3 +22,44 @@
 }
 
 /* Page 2 */
+.card-text {
+    font-size: 1.2em;
+}
+
+/* Page 3 */
+#demo {
+    margin: auto;
+    display: block;
+    max-width: 900px;
+}
+
+.carousel-inner > * img {
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    font-size: 1.3em;
+}
+
+/* Page 4 */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.info > * {
+    display: block;
+    border: 2px solid black;
+    background-color: rgb(148, 155, 216);
+    font-size: 1.4em;
+    padding: 30px;
+    margin: 10px;
+}
+
+.image-container img {
+    width: 100%;
+    border: 2px solid black;
+    margin: 10px;
+}
